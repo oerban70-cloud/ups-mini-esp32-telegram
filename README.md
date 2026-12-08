@@ -7,7 +7,7 @@ relay, lalu mengirim peringatan ke Telegram — supaya kamu sempat
 menyimpan pekerjaan sebelum baterai habis.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/mR7A-pdcWXE
 
 ## Komponen
 
